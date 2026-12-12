@@ -1,45 +1,45 @@
 {
-  "accuracy": 0.4909,
-  "precision": 0.4818,
-  "recall": 0.6729,
-  "f1_score": 0.5615,
-  "auc_roc": 0.5081,
+  "accuracy": 0.4774,
+  "precision": 0.4721,
+  "recall": 0.6773,
+  "f1_score": 0.5564,
+  "auc_roc": 0.5068,
   "confusion_matrix": [
     [
-      127,
-      270
+      116,
+      284
     ],
     [
-      122,
-      251
+      121,
+      254
     ]
   ],
-  "n_test_samples": 770,
+  "n_test_samples": 775,
   "n_train_samples": 100,
   "test_up_pct": 48.4,
-  "pred_up_pct": 67.7,
+  "pred_up_pct": 69.4,
   "top_features": [
     "day_of_week",
     "week_of_year",
-    "daily_return",
-    "daily_return_lag2",
     "is_monday",
     "daily_return_lag3",
+    "daily_return",
+    "daily_return_lag2",
     "volume_change_lag1",
     "volume_change_lag2",
     "volume_change",
     "volume_change_lag3"
   ],
   "top_feature_scores": [
-    0.0877,
-    0.0798,
-    0.0757,
+    0.0903,
+    0.0853,
     0.0746,
-    0.0737,
-    0.0709,
-    0.0696,
-    0.0672,
-    0.0665,
-    0.064
+    0.0727,
+    0.0726,
+    0.0716,
+    0.0697,
+    0.069,
+    0.0671,
+    0.0667
   ]
 }
