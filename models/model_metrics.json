@@ -1,23 +1,23 @@
 {
-  "accuracy": 0.4919,
-  "precision": 0.4862,
+  "accuracy": 0.4889,
+  "precision": 0.4818,
   "recall": 0.6726,
-  "f1_score": 0.5644,
-  "auc_roc": 0.5121,
+  "f1_score": 0.5614,
+  "auc_roc": 0.5073,
   "confusion_matrix": [
     [
       131,
-      280
+      285
     ],
     [
       129,
       265
     ]
   ],
-  "n_test_samples": 805,
+  "n_test_samples": 810,
   "n_train_samples": 100,
-  "test_up_pct": 48.9,
-  "pred_up_pct": 67.7,
+  "test_up_pct": 48.6,
+  "pred_up_pct": 67.9,
   "top_features": [
     "day_of_week",
     "week_of_year",
